@@ -7,14 +7,17 @@ import matplotlib.pyplot as plt
 # -----------------------------
 # Title
 # -----------------------------
-st.title("NovaMart Dashboard - Mohammed Minshan")
+st.title("NovaMart Dashboard - MUHAMMED FASINNAJ")
+
+from pathlib import Path
 
 # -----------------------------
 # Load Data
 # -----------------------------
 @st.cache_data
 def load_data():
-    return pd.read_csv("C:\\Users\\minsh\\Desktop\\OJT 2 sem\\OJT_SEM_2_FINAL_EXAM\\Project2_NovaMart_Streamlit\\data\\novamart_clean.csv")
+    data_path = Path(__file__).resolve().parent / "novamart_clean.csv"
+    return pd.read_csv(data_path)
 
 df = load_data()
 
